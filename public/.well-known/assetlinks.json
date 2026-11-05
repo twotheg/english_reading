@@ -1,8 +1,17 @@
-[{
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "com.twotheg.readflow",
-        "sha256_cert_fingerprints": ["8A:20:B8:DD:03:50:54:AC:6F:44:1B:0C:6C:54:A0:83:75:B2:3C:D4:2F:03:04:E4:5D:FB:04:38:3D:34:9F:4D"]
-      }
-    }]
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.twotheg.readflow",
+      "sha256_cert_fingerprints": [
+        "8A:20:B8:DD:03:50:54:AC:6F:44:1B:0C:6C:54:A0:83:75:B2:3C:D4:2F:03:04:E4:5D:FB:04:38:3D:34:9F:4D",
+        "5F:7B:0A:12:D5:DD:61:2D:14:2F:17:09:E4:83:3A:CF:D9:A5:C4:A5:D0:41:7A:23:ED:AF:F6:B6:0F:58:72:F9",
+        "0E:44:A8:82:4F:80:C0:8B:84:C5:4B:B0:3F:7E:44:FA:D9:D3:87:5D:93:DE:79:4D:C0:FA:26:99:ED:61:BD:F8",
+        "2A:81:6F:0E:4E:55:9C:B4:E0:E5:34:D8:64:E9:B3:51:17:2C:FF:16:04:05:74:75:DA:04:73:88:CC:B2:12:D6"
+      ]
+    }
+  }
+]
