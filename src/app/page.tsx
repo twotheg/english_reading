@@ -3,6 +3,7 @@ import { levels } from "@/db/schema";
 import { LevelCard } from "@/components/level-card";
 import { BookOpenText, Headphones } from "lucide-react";
 import { LoginButton } from "@/components/login-button"; // 로그인 버튼 컴포넌트 불러오기
+import ReadFlowFooter from "@/components/ReadFlowFooter";
 
 export const dynamic = "force-dynamic";
 
@@ -27,7 +28,7 @@ export default async function HomePage() {
             </div>
             <LoginButton />
           </div>
-          
+
           <h1 className="text-3xl font-extrabold tracking-tight text-white">
             ReadFlow: English Reading
           </h1>
@@ -56,6 +57,8 @@ export default async function HomePage() {
           ) : (
             levelsWithCount.map((level) => <LevelCard key={level.id} level={level} />)
           )}
+
+          <ReadFlowFooter />
         </div>
       </section>
     </main>
